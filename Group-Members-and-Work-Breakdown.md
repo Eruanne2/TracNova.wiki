@@ -31,4 +31,4 @@
 **Graphs and dashboard.** 
 * Chris and Wenchong will finish and debug the front end.
 * Charis and Justin will complete styling. 
-If we have finished all of our basic MVPs, we will add other features such as mobile display or multi-variable correlations.
+* If the team has finished all of our basic MVPs, we will add other features such as mobile display or multi-variable correlations.
