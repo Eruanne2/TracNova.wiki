@@ -1,3 +1,10 @@
 # Technologies and Technical Challenges
 
-stuff here
+## Technologies
+* MongoDB
+* Express
+* React
+* Node.js
+
+## Technical Challenges
+* Turning on my computer
