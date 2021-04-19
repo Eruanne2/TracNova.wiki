@@ -8,3 +8,4 @@
 
 ## Technical Challenges
 * Turning on my computer
+* Doing anything with Heroku
