@@ -2,9 +2,9 @@ Welcome to the TracNova wiki!
 
 # TracNova Design Documents
 
-[TracNova Live (not yet)](https://github.com/Eruanne2/TracNova/wiki/Home/)
+[TracNova Live (not yet)](https://github.com/Eruanne2/TracNova/wiki/)
 
-* [MVP List](https://github.com/hongchris96/disGuy/wiki/MVP-List)
+* [Background and Overview](https://github.com/Eruanne2/TracNova/wiki/Background-and-Overview)
 * [Schema](https://github.com/hongchris96/disGuy/wiki/Schema)
 * [Sample State](https://github.com/hongchris96/disGuy/wiki/Sample-State)
 * [frontend routes](https://github.com/hongchris96/disGuy/wiki/frontend-routes)
