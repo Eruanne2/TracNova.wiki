@@ -16,9 +16,9 @@
 ## Day 2
 **Variables and Correlations.** 
 * Chris will finish out the rest of the basic backend structure, finalizing the schema/models/api for all four collections. 
-* Wenchong will build out components, communicating with Justin about styling as he goes. 
+* Charis will flesh out the backend api by creating utils to be used by the frontend.
+* Wenchong will begin building out components, communicating with Justin about styling as he goes. 
 * Justin will finalize details of design and begin styling behind Wenchong. 
-* Charis will work with Chris and/or Wenchong, helping to test and evaluate that the functionality matches the project goals. 
 
 ## Day 3
 **Math and finish design.** 
