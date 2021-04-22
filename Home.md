@@ -2,7 +2,7 @@ Welcome to the TracNova wiki!
 
 # TracNova Design Documents
 
-[TracNova Live](https://align-financial.herokuapp.com/#/)
+[TracNova Live](https://trac-nova.herokuapp.com/#/login)
 
 * [Background and Overview](https://github.com/Eruanne2/TracNova/wiki/Background-and-Overview)
 * [Frontend Routes](https://github.com/Eruanne2/TracNova/wiki/Frontend-Routes)
