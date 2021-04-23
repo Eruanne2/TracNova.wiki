@@ -28,13 +28,14 @@
 * Charis will help Wenchong (or Chris/Justin if they need it) to flesh out the rest of the frontend logic.
 
 ## Day 4
-**Putting it all together.** 
+**Put it all together.** 
 * Justin will generate graphs using the real user data.
 * Chris will finalize the positioning of elements on all pages.
 * Wenchong will continue building out frontend functionality.
 * Charis will build out the static pages (Splash and 404), helping with other issues as they come up.
 
 ## Day 5
+**Make it presentable.**
 * Wenchong will finish CRUD operations for correlations.
 * Justin will link all charts.
 * Charis will go through website testing and debugging and searching for presentational improvements.
